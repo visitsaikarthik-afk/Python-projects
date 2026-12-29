@@ -29,7 +29,7 @@ This project will continue to evolve as new features, improvements, and programm
 
 ---
 
-**Author:** [Your Name]
+**Author:** [Sai Karthikeyan]
 
 **Language:** Python
 
