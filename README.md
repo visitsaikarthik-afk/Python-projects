@@ -1,4 +1,4 @@
-# Python Project 🐍
+# Python Project 
 
 A Python project focused on developing programming skills, exploring software development, and solving problems through code.
 
